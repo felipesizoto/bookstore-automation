@@ -123,7 +123,7 @@ test.describe.serial('Fluxo BookStore API', () => {
     console.log('========== COLEÇÃO DO USUÁRIO ==========');
     console.log(body.books);
 
-    // ✅ validações profissionais
+    // validações profissionais
 
     const bookExists = body.books.some(book => book.isbn === isbn);
 
